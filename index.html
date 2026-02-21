@@ -3,93 +3,192 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>الواجهات الخارجية - مؤسسة رفادة العز</title>
+<title>مؤسسة رفادة العز | الواجهات الخارجية</title>
 
 <style>
-body {
+:root {
+    --primary: #1e2a38;
+    --gold: #c6a15b;
+    --light: #f4f6f9;
+    --text: #333;
+}
+
+* {
     margin: 0;
-    font-family: Arial, sans-serif;
-    background-color: #f5f5f5;
-    color: #222;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Tahoma", Arial, sans-serif;
+    background: var(--light);
+    color: var(--text);
     line-height: 1.8;
 }
 
-.container {
-    max-width: 1100px;
-    margin: 60px auto;
-    background: #ffffff;
-    padding: 40px;
-    border-radius: 8px;
-    box-shadow: 0 5px 20px rgba(0,0,0,0.05);
+header {
+    background: var(--primary);
+    color: white;
+    padding: 20px 40px;
 }
 
-h1 {
-    font-size: 28px;
+header h1 {
+    font-size: 22px;
+}
+
+.hero {
+    background: linear-gradient(rgba(30,42,56,0.85), rgba(30,42,56,0.85)),
+                url('https://images.unsplash.com/photo-1503387762-592deb58ef4e');
+    background-size: cover;
+    background-position: center;
+    color: white;
+    padding: 100px 20px;
+    text-align: center;
+}
+
+.hero h2 {
+    font-size: 36px;
+    margin-bottom: 15px;
+}
+
+.hero p {
+    max-width: 800px;
+    margin: auto;
+    font-size: 18px;
+}
+
+.section {
+    max-width: 1100px;
+    margin: 60px auto;
+    padding: 40px;
+    background: white;
+    border-radius: 10px;
+    box-shadow: 0 8px 25px rgba(0,0,0,0.05);
+}
+
+.section h3 {
+    font-size: 24px;
     margin-bottom: 20px;
-    border-right: 4px solid #b9935a;
+    border-right: 5px solid var(--gold);
     padding-right: 12px;
 }
 
-h2 {
-    margin-top: 30px;
-    font-size: 20px;
-    color: #333;
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+    gap: 25px;
 }
 
-ul {
-    padding-right: 20px;
+.card {
+    background: var(--light);
+    padding: 20px;
+    border-radius: 8px;
+    transition: 0.3s;
 }
 
-li {
-    margin-bottom: 8px;
+.card:hover {
+    transform: translateY(-5px);
 }
 
-strong {
-    color: #000;
+.card h4 {
+    margin-bottom: 10px;
+    color: var(--primary);
+}
+
+footer {
+    background: var(--primary);
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 60px;
+    font-size: 14px;
+}
+
+@media (max-width: 768px) {
+    .hero h2 {
+        font-size: 26px;
+    }
 }
 </style>
 </head>
 
 <body>
 
-<div class="container">
+<header>
+<h1>مؤسسة رفادة العز</h1>
+</header>
 
-<h1>الواجهات الخارجية (الزجاجية)</h1>
-
+<section class="hero">
+<h2>الواجهات الخارجية (الزجاجية)</h2>
 <p>
-تُعد الواجهات الزجاجية من العناصر المعمارية الأساسية في المباني الحديثة، حيث تمثل الهوية البصرية للمشروع وتحقق الأداء الإنشائي والعزل الحراري والصوتي. 
-في <strong>مؤسسة رفادة العز</strong> نقوم بتنفيذ جميع أنظمة الألومنيوم متعددة القطاعات وفق أعلى المعايير الفنية والهندسية.
+تنفيذ متكامل لأنظمة الواجهات الألومنيوم والزجاج متعددة القطاعات وفق أعلى المعايير الفنية والهندسية المعتمدة.
 </p>
+</section>
 
-<h2>أنظمة الواجهات</h2>
-<ul>
-<li>أنظمة الكارتن وول (Curtain Wall)</li>
-<li>أنظمة الستركشر (Structural Glazing)</li>
-<li>أنظمة السرايا (Stick System)</li>
-<li>أنظمة الوبكو والقطاعات المتخصصة</li>
-<li>الأنظمة الثابتة والمتحركة</li>
-</ul>
+<section class="section">
+<h3>أنظمة الواجهات</h3>
+<div class="grid">
 
-<h2>النوافذ</h2>
-<ul>
-<li>نوافذ ألومنيوم ثابتة ومتحركة</li>
-<li>أنظمة Sliding و Hinged و Tilt & Turn</li>
-<li>أنظمة Thermal Break للعزل الحراري</li>
-<li>زجاج مزدوج ومصفح ومعالج حرارياً</li>
-</ul>
+<div class="card">
+<h4>الكارتن وول</h4>
+<p>أنظمة Curtain Wall بكافة أنواعها مع تحقيق أعلى أداء حراري وإنشائي.</p>
+</div>
 
-<h2>الدرابزينات</h2>
-<ul>
-<li>درابزينات زجاجية داخلية وخارجية</li>
-<li>درابزينات معدنية (ستانلس ستيل / حديد)</li>
-<li>أنظمة تثبيت أرضية وجانبية مخفية</li>
-</ul>
+<div class="card">
+<h4>الستركشر</h4>
+<p>Structural Glazing بتثبيت مخفي يحقق مظهر معماري انسيابي.</p>
+</div>
 
-<p>
-تنفذ جميع الأعمال وفق دراسات إنشائية دقيقة واختبارات مقاومة الرياح والعزل، مع إشراف هندسي وضبط جودة صارم لضمان واجهات متينة، آمنة، ومستدامة.
-</p>
+<div class="card">
+<h4>السرايا والوبكو</h4>
+<p>أنظمة متعددة القطاعات تناسب المشاريع التجارية والصناعية.</p>
+</div>
 
 </div>
+</section>
+
+<section class="section">
+<h3>النوافذ والأنظمة المتحركة</h3>
+<div class="grid">
+
+<div class="card">
+<h4>النوافذ الثابتة والمتحركة</h4>
+<p>Sliding – Hinged – Tilt & Turn بأنظمة عزل متقدمة.</p>
+</div>
+
+<div class="card">
+<h4>Thermal Break</h4>
+<p>عزل حراري عالي الكفاءة لرفع كفاءة الطاقة بالمبنى.</p>
+</div>
+
+<div class="card">
+<h4>الزجاج المعالج</h4>
+<p>زجاج مزدوج، مصفح، ومعالج حرارياً وفق متطلبات السلامة.</p>
+</div>
+
+</div>
+</section>
+
+<section class="section">
+<h3>الدرابزينات</h3>
+<div class="grid">
+
+<div class="card">
+<h4>درابزينات زجاجية</h4>
+<p>تنفيذ داخلي وخارجي وفق معايير التحميل والسلامة.</p>
+</div>
+
+<div class="card">
+<h4>درابزينات معدنية</h4>
+<p>ستانلس ستيل وحديد معالج بلمسات معمارية متقنة.</p>
+</div>
+
+</div>
+</section>
+
+<footer>
+© 2026 مؤسسة رفادة العز - جميع الحقوق محفوظة
+</footer>
 
 </body>
 </html>
